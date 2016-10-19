@@ -3,16 +3,16 @@ Powershell for loading encryption key created in one service instance to another
     # Import NAVAdminTools first
 
     # Parameters
-    $Encryption_Key_Password = "Alka2016!"
+    $Encryption_Key_Password = "p@ssword"
     $DatabaseUserName = "navtest"
-    $DatabasePassword = "rougE-rT_vB2016!"
+    $DatabasePassword = "p@ssword"
 
-    $EncryptionKeyFilePath = "c:\cgi\sqlencryption\EncryptionKey.key" # REMEMBER FILE EXTENSION (.Key)
+    $EncryptionKeyFilePath = "c:\encryption\EncryptionKey.key" # REMEMBER FILE EXTENSION (.Key)
 
     $ExportFromServiceTier = "TEMP"
     $ImportToServicetier = "TEST"
-    $ApplicationDatabaseServer = "alkaassql001.database.windows.net"
-    $ApplicationDatabaseName = "dynamicsnav-test-sql"
+    $ApplicationDatabaseServer = "databaseserver" #include instance if applicable
+    $ApplicationDatabaseName = "databasename"
 
     # Execution             
     $Secure_String_KeyPassword = ConvertTo-SecureString $Encryption_Key_Password -AsPlainText -Force
